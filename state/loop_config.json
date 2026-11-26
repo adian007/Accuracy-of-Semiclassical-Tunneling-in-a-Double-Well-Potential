@@ -1,0 +1,3 @@
+{"tool": "codex", "max_iterations": 40, "max_budget_usd": 25, "per_run_budget_usd": 2.5,
+ "max_turns": 60, "timeout_minutes": 45, "checkpoint_every": 8, "max_consecutive_red": 3,
+ "planner_every": 5, "branch": "loop/main", "verifier_worktree": "../dwt-verify"}

@@ -1,0 +1,12 @@
+Format: - [ ] Txxx | role=<role> | deps=<ids|-> | <task> | accept: <criterion>
+- [ ] T001 | role=numericist | deps=- | uv env, package skeleton, HO oracle test passes | accept: test_ho green
+- [ ] T002 | role=theorist | deps=- | Re-derive §1–§3 mappings; confirm 71/72, 6299/10368 vs EST15 | accept: claims C001–C006 proposed w/ eq refs
+- [ ] T003 | role=numericist | deps=T001 | sinc-DVR parity solver float64 + convergence table at g=0.007 | accept: ZJJ oracle rel 1e−6
+- [ ] T004 | role=numericist | deps=T003 | mp/flint high-precision path; g=0.005 oracle | accept: ΔE rel 1e−8
+- [ ] T005 | role=theorist | deps=T002 | Implement LL, Garg, 1/2/3-loop in semiclassical.py with docstring maths | accept: test_semiclassical green
+- [ ] T006 | role=verifier | deps=T001 | HO-basis mp solver in verify/, blind to src/dwt/solvers | accept: g=0.007 oracle 1e−8
+- [ ] T007 | role=numericist | deps=T004,T005 | Scan S0∈[2,40], errors + thresholds JSON + figures | accept: C010–C015 proposed
+- [ ] T008 | role=verifier | deps=T006,T007 | Independently recompute scan at 10 S0 values | accept: claims verified/disputed
+- [ ] T009 | role=referee | deps=T008 | Full review of M1–M3 claims | accept: review file, statuses set
+- [ ] T010 | role=numericist | deps=T009 | Split-operator dynamics + tilt scans | accept: M5 criteria
+- [ ] T011 | role=scribe | deps=T010 | Draft paper/main.tex from accepted claims | accept: builds, no orphan numbers
