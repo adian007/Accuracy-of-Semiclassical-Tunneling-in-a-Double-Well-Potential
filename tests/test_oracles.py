@@ -19,7 +19,7 @@ def test_zjj_float64(key, rtol):
 
 def test_zjj_low_barrier():
     r = GOLD["zjj1_g0.08"]; e_even, e_odd = lowest_pair(zj_double_well(0.08))
-    assert abs(e_even - 0.3178513646) < 2e-10 and abs(e_odd - 0.5661147594) < 2e-10
+    assert abs(e_even - float(r["E_plus"])) < 2e-10 and abs(e_odd - float(r["E_minus"])) < 2e-10
 
 @pytest.mark.slow
 def test_zjj_g0005_high_precision():
