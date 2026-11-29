@@ -1,0 +1,36 @@
+couplings = [0.025, 0.030, 0.035]
+bias_ratios = [-2.0, -1.0, -0.5, 0.0, 0.5, 1.0, 2.0]
+finish_peak_factor = 1.25
+transfer_time_rtol = 1e-3
+tilt_probability_atol = 1e-3
+refinement_atol = 1e-4
+
+[[runs]]
+refinement = "baseline"
+dt = 0.08
+L = 12.0
+n = 192
+
+[[runs]]
+refinement = "time"
+dt = 0.04
+L = 12.0
+n = 192
+
+[[runs]]
+refinement = "time"
+dt = 0.02
+L = 12.0
+n = 192
+
+[[runs]]
+refinement = "grid"
+dt = 0.02
+L = 12.0
+n = 288
+
+[[runs]]
+refinement = "box"
+dt = 0.02
+L = 14.0
+n = 336

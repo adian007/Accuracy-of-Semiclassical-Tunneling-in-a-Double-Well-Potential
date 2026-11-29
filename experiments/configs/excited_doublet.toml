@@ -1,0 +1,30 @@
+couplings = ["0.003", "0.005", "0.007"]
+benchmark_key = "zjj2_N1_g0.005"
+benchmark_g = "0.005"
+benchmark_odd = "1.4632133515953414514969757270236354918578"
+benchmark_source = "ZJJ II Eqs. (8.30)–(8.32)"
+reference_rtol = "1e-8"
+
+[[runs]]
+refinement = "baseline"
+L = "16"
+n = 96
+dps = 45
+
+[[runs]]
+refinement = "grid"
+L = "16"
+n = 120
+dps = 45
+
+[[runs]]
+refinement = "box"
+L = "18"
+n = 135
+dps = 45
+
+[[runs]]
+refinement = "precision"
+L = "18"
+n = 135
+dps = 60

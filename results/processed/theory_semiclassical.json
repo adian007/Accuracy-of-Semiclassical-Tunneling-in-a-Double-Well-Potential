@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "git_commit": "ca4203f81fe274dff8b56099c512c19598a99c8f",
+    "includes_uncommitted_changes": true,
+    "timestamp_utc": "2026-11-27T00:22:31.004959+00:00",
+    "python": "3.13.14",
+    "mpmath": "1.4.1",
+    "params": {
+      "reference_key": "zjj2_g0.007",
+      "g": "0.007",
+      "dps": 50
+    },
+    "method": "ZJJ instanton series and Garg and Landau\u2013Lifshitz WKB"
+  },
+  "reference_gap": "5.897384929204096230062924414346e-10",
+  "instanton": [
+    {
+      "loops": 1,
+      "gap": "6.15972370229108445544243166257e-10",
+      "relative_error": "0.04448391553820332726"
+    },
+    {
+      "loops": 2,
+      "gap": "5.90460847895452870757952428454e-10",
+      "relative_error": "0.0012248733696627394558"
+    },
+    {
+      "loops": 3,
+      "gap": "5.89800707311968202178696608324e-10",
+      "relative_error": "0.00010549488002807975039"
+    }
+  ],
+  "wkb": {
+    "action_at_well_minimum": "23.8095238095238095238095238095",
+    "action_at_barrier_top": "0.0",
+    "ll_gap": "5.84037093432255963385269740839e-10",
+    "garg_gap": "6.2786767764940577949138787037e-10",
+    "ll_over_garg": "0.930191367102632858668124623633",
+    "garg_A": "0.693147180559945309417232121458",
+    "garg_closed_gap": "6.15972370229108445544243166257e-10"
+  }
+}

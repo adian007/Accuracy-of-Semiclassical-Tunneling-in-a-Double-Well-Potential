@@ -1,0 +1,119 @@
+\documentclass{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{amsmath,booktabs,graphicx}
+\graphicspath{{../results/figures/}{results/figures/}}
+
+\newcommand{\todo}[1]{\textit{Draft note: #1}}
+\title{Accuracy of Semiclassical Tunnel Splittings\\in a Symmetric Quartic Double Well}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We compare fixed-energy WKB and instanton approximations to the ground-doublet
+splitting of a symmetric quartic double well. Parity sinc discrete-variable
+representation (DVR) and an independent harmonic-oscillator Galerkin
+calculation agree to within $10^{-6}$ relative at all 197 sampled actions. % C015 C021
+The one-loop instanton and Garg closed form cross the $5\%$ error cutoff % C008 C018
+near $S_0/\hbar=21.4$. % C008 C018
+The two- and three-loop approximations have an early interval of agreement
+followed by an exit and a later re-entry. % C019 C020
+\end{abstract}
+
+\section{Model and numerical reference}
+
+We use the centered quartic potential in canonical units
+$\hbar=m=\omega=1$. With coupling $g$ and minima at $y=\pm a$, % C015 C021
+\[
+ V(y)=\frac{(y^2-a^2)^2}{8a^2}, \qquad a=\frac{1}{2\sqrt{g}}, \qquad % C015 C021
+ s\equiv S_0/\hbar=\frac{1}{6g}, \qquad \frac{V_0}{\hbar\omega}=\frac{3s}{16}. % C015 C017 C021
+\]
+The splitting $\Delta E=E_{\mathrm{odd}}-E_{\mathrm{even}}$ is resolved
+by parity. We compare each approximation to the reference using
+the signed relative error $(\Delta E_{\rm app}-\Delta E)/\Delta E$.
+
+The reference scan covers $2\leq s\leq40$. Grid and box refinements % C015 C016 C021
+are checked independently. Through the sampled cap $s=25$, the float64 % C010
+solver extracts the gap from a cross-parity contraction of the eigenvector
+equations. If $u_{\rm e}$ and $u_{\rm o}$ are their half-grid eigenvectors,
+then $\Delta E\,\langle u_{\rm o},u_{\rm e}\rangle
+=\langle u_{\rm o},(H_{\rm o}-H_{\rm e})u_{\rm e}\rangle$.
+At $g=0.007$, this contraction meets the $10^{-6}$ splitting % C012
+tolerance. Direct subtraction of parity energies yields a larger error
+in the recorded refinements. Above the cap we use Flint and refine the
+working precision in addition to the grid and box. At $g=0.005$, the % C010 C014
+high-precision gap agrees with the benchmark of Zinn-Justin and
+Jentschura, part II, Eq.~(8.18), to its reported digits. % C014
+
+An independent calculation in a parity-resolved harmonic-oscillator basis
+repeats the scan. It varies basis size, oscillator frequency, and working
+precision and checks residuals including the omitted coupled basis states.
+The largest relative gap difference is $2.6090\times10^{-8}$ at $s=25$. % C021
+These comparisons provide empirical convergence evidence for the sampled
+splittings.
+
+\paragraph{Low-barrier benchmark.}
+At $g=0.08$, both parity levels from the DVR calculations agree with the % C013
+independent Galerkin calculation. The published Zinn-Justin and Jentschura
+caption in part I, Fig.~2.1, differs from the calculated energy of each % C013
+level by more than
+the benchmark tolerance of $2\times10^{-10}$ in canonical energy units. % C013
+
+\paragraph{Data and provenance.}
+The repository's processed scan contains the gap and refinement history for
+each action, the signed errors, and the exact threshold witnesses.
+The independent comparison records both gaps at each coordinate.
+Source comments in this manuscript identify the accepted claims in the
+repository ledger, which records the producing commands and artifact paths.
+
+\clearpage
+\section{Accuracy thresholds}
+
+Figure~\ref{fig:accuracy} shows the absolute errors. The fixed-energy
+WKB formulas have a real barrier action for $s\geq 8/3$. % C017
+We distinguish the first sampled entry below $5\%$ from the entry that % C008 C016 C017 C018 C019 C020
+remains below the cutoff at every subsequent sampled action. The independent
+reference leaves all sampled cutoff classifications unchanged. % C021
+
+\begin{figure}[ht]
+  \centering
+  \includegraphics[width=\linewidth]{scan_S0_errors.pdf}% C008 C015 C016 C017 C018 C019 C020 C021
+  \caption{Absolute relative splitting errors across the scan. Shading marks
+  the region outside the fixed-energy WKB domain. The horizontal line
+  marks the $5\%$ cutoff. The Garg closed-form and one-loop curves coincide.}% C008 C016 C017 C018 C019 C020
+  \label{fig:accuracy}
+\end{figure}
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{@{}llcc@{}}
+\toprule
+Approximation & Entry & $s=S_0/\hbar$ & $V_0/(\hbar\omega)$ \\
+\midrule
+Landau--Lifshitz WKB & Both & $[12.179687,12.180176]$ & $[2.283691,2.283783]$ \\ % C016
+Garg WKB & Both & $[30.933105,30.933594]$ & $[5.799957,5.800049]$ \\ % C017
+One loop / Garg closed form & Both & $[21.368652,21.369141]$ & $[4.006622,4.006714]$ \\ % C008 C018
+Two loops & First & At $2$ & At $0.375$ \\ % C019
+ & Persistent & $[5.333007,5.333497]$ & $[0.999938,1.000031]$ \\ % C019
+Three loops & First & $[2.501953,2.502605]$ & $[0.469116,0.469239]$ \\ % C020
+ & Persistent & $[3.916015,3.916504]$ & $[0.734252,0.734345]$ \\ % C020
+\bottomrule
+\end{tabular}
+\caption{Sampled threshold brackets, rounded outward. Both denotes
+coincident first and persistent brackets. The two-loop approximation is
+already within tolerance at the lower edge of the scan.}% C008 C016 C017 C018 C019 C020
+\label{tab:thresholds}
+\end{table}
+
+The higher loop orders reach the cutoff at smaller actions, but their first
+entries precede an intervening loss of accuracy. % C019 C020
+The persistent brackets in Table~\ref{tab:thresholds} apply through the
+sampled upper endpoint. Additional samples could resolve structure between
+the recorded actions. % C008 C016 C017 C018 C019 C020
+\todo{Add the asymptotic WKB analysis and the dynamics and tilt results after
+claim acceptance.}
+
+\end{document}

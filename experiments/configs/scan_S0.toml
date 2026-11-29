@@ -1,0 +1,16 @@
+s0_min = "2"
+s0_max = "40"
+coarse_step = "1/2"
+anchors = ["8/3", "500/21", "100/3"]
+reference_rtol = 1e-6
+threshold_error = 0.05
+threshold_bracket_width = "1/1000"
+
+[reference]
+min_tail = 7
+box_extension = 1
+grid_spacing_coarse = "0.18"
+grid_spacing_fine = "0.15"
+float64_max_S0 = 25
+flint_dps = 35
+flint_refined_dps = 45

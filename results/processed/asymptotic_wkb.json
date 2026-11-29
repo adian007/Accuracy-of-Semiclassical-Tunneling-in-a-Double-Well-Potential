@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "git_commit": "ca4203f81fe274dff8b56099c512c19598a99c8f",
+    "includes_uncommitted_changes": true,
+    "timestamp_utc": "2026-11-27T19:57:51.306626+00:00",
+    "python": "3.13.14",
+    "numpy": "2.5.5",
+    "mpmath": "1.4.1",
+    "params": {
+      "g": [
+        "0.001",
+        "0.0001",
+        "0.00001",
+        "0.000001"
+      ],
+      "dps": 60
+    },
+    "method": "Exact WKB prefactor ratio with leading instanton normalization",
+    "source_sha256": {
+      "experiments/asymptotic_wkb.py": "9f1b703dd387a18d268ebeefc6f9d5e558ede9d39cfb73bde36066020882164e",
+      "src/dwt/semiclassical.py": "a0d7512347e2c4d674dcdcfd96f58b9f08a3ed1bc2e92807e4f2da91c05ce611"
+    }
+  },
+  "claim": "C009",
+  "limit_expression": "sqrt(e/pi) - 1",
+  "limiting_relative_error": "-0.06980863289736714133187537636666844397029",
+  "limiting_percent_error": "-6.980863289736714133187537636666844397029",
+  "small_coupling_checks": [
+    {
+      "g": "0.001",
+      "garg_wkb_over_leading_instanton": "1.0041257323849392879636623322",
+      "ll_relative_to_leading_instanton": "-0.0659709122499208591401836865716"
+    },
+    {
+      "g": "0.0001",
+      "garg_wkb_over_leading_instanton": "1.00058273368400758932405470489",
+      "ll_relative_to_leading_instanton": "-0.0692665790551833681563264179353"
+    },
+    {
+      "g": "0.00001",
+      "garg_wkb_over_leading_instanton": "1.00007550116750985670025822269",
+      "ll_relative_to_leading_instanton": "-0.0697384023631433028412337534288"
+    },
+    {
+      "g": "0.000001",
+      "garg_wkb_over_leading_instanton": "1.00000927644847361059568784215",
+      "ll_relative_to_leading_instanton": "-0.0698000040250796163600216839585"
+    }
+  ]
+}

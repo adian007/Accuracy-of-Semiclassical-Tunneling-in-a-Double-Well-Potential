@@ -1,0 +1,25 @@
+{
+  "source": "https://arxiv.org/html/quant-ph/0501136#Ch2.F1",
+  "blind_sha256": "bb8c9c12ced53a35da0c57a75e347da7fef2b6dd7f772895a525cf040bd08cba",
+  "absolute_tolerance": "2E-10",
+  "levels": {
+    "even": {
+      "blind": "0.3178513326884718687472644474973472152756206253410748255",
+      "published": "0.3178513646",
+      "sinc_dvr": "0.31785133268847704",
+      "blind_minus_published": "-3.191152813125273555250265278E-8",
+      "blind_minus_sinc_dvr": "-5.171252735552502652784724379E-15",
+      "published_within_tolerance": false,
+      "sinc_dvr_within_tolerance": true
+    },
+    "odd": {
+      "blind": "0.566114745682232299653454548256165481339626012400896698",
+      "published": "0.5661147594",
+      "sinc_dvr": "0.5661147456822477",
+      "blind_minus_published": "-1.371776770034654545174383452E-8",
+      "blind_minus_sinc_dvr": "-1.540034654545174383451866037E-14",
+      "published_within_tolerance": false,
+      "sinc_dvr_within_tolerance": true
+    }
+  }
+}

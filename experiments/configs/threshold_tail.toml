@@ -1,0 +1,43 @@
+actions = ["40", "56", "72", "80", "88", "96", "112"]
+bracket_width = "1/1024"
+reference_rtol = "1e-6"
+
+[[refinements]]
+basis_size = 192
+frequency = "1.25"
+dps = 90
+
+[[refinements]]
+basis_size = 256
+frequency = "1.25"
+dps = 90
+
+[[refinements]]
+basis_size = 256
+frequency = "1.75"
+dps = 90
+
+[[refinements]]
+basis_size = 256
+frequency = "1.75"
+dps = 110
+
+[[fallback_refinements]]
+basis_size = 320
+frequency = "1.25"
+dps = 90
+
+[[fallback_refinements]]
+basis_size = 384
+frequency = "1.25"
+dps = 90
+
+[[fallback_refinements]]
+basis_size = 384
+frequency = "1.75"
+dps = 90
+
+[[fallback_refinements]]
+basis_size = 384
+frequency = "1.75"
+dps = 110

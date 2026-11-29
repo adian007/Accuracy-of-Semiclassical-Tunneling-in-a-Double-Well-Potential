@@ -1,0 +1,25 @@
+reference_key = "zjj2_g0.005"
+g = "0.005"
+
+[[runs]]
+dps = 50
+L = "14"
+n = 72
+
+[[runs]]
+dps = 50
+L = "16"
+n = 88
+
+[[runs]]
+dps = 50
+
+[[runs]]
+dps = 50
+L = "18"
+n = 128
+
+[[runs]]
+dps = 65
+L = "18"
+n = 128

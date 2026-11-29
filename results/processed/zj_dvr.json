@@ -1,0 +1,149 @@
+{
+  "metadata": {
+    "git_commit": "ca4203f81fe274dff8b56099c512c19598a99c8f",
+    "includes_uncommitted_changes": true,
+    "timestamp_utc": "2026-11-26T23:54:47.859537+00:00",
+    "python": "3.13.14",
+    "numpy": "2.5.5",
+    "mpmath": "1.4.1",
+    "params": {
+      "rtol": 1e-12,
+      "cases": [
+        {
+          "key": "zjj2_g0.007",
+          "g": 0.007
+        },
+        {
+          "key": "zjj1_g0.08",
+          "g": 0.08,
+          "full_grid": [
+            [
+              8.0,
+              121
+            ],
+            [
+              10.0,
+              201
+            ],
+            [
+              12.0,
+              301
+            ]
+          ]
+        }
+      ]
+    },
+    "method": "Float64 parity-split midpoint sinc-DVR with cross-parity gap"
+  },
+  "cases": [
+    {
+      "g": 0.007,
+      "reference_key": "zjj2_g0.007",
+      "reference_gap_from_float_levels": 5.897384802722172e-10,
+      "reference_gap_from_decimal_string": "5.897384929204096230062924414346e-10",
+      "even_level_error": 2.7200464103316335e-15,
+      "odd_level_error": 2.7200464103316335e-15,
+      "returned_gap_relative_error": 0.0,
+      "parity_history": [
+        {
+          "L": 10.976143046671968,
+          "n": 25,
+          "E_even": 0.4927625138345558,
+          "E_odd": 0.4927625144242943,
+          "gap": 5.897384901894817e-10,
+          "direct_gap": 5.897357602258069e-10,
+          "gap_relative_error": 1.6816376735562244e-08,
+          "direct_gap_relative_error": -4.6122925692060335e-06
+        },
+        {
+          "L": 11.976143046671968,
+          "n": 33,
+          "E_even": 0.4927625138345588,
+          "E_odd": 0.4927625144242973,
+          "gap": 5.897384910769994e-10,
+          "direct_gap": 5.897422550305009e-10,
+          "gap_relative_error": 1.8321311134883445e-08,
+          "direct_gap_relative_error": 6.400732545097654e-06
+        },
+        {
+          "L": 12.976143046671968,
+          "n": 41,
+          "E_even": 0.4927625138345556,
+          "E_odd": 0.4927625144242941,
+          "gap": 5.897384932619645e-10,
+          "direct_gap": 5.89736259826168e-10,
+          "gap_relative_error": 2.2026284129950113e-08,
+          "direct_gap_relative_error": -3.765136791233914e-06
+        }
+      ],
+      "full_grid_history": []
+    },
+    {
+      "g": 0.08,
+      "reference_key": "zjj1_g0.08",
+      "reference_gap_from_float_levels": 0.24826339479999998,
+      "reference_gap_from_decimal_string": null,
+      "even_level_error": -3.191152297965516e-08,
+      "odd_level_error": -1.371775226743921e-08,
+      "returned_gap_relative_error": 7.32841454187394e-08,
+      "parity_history": [
+        {
+          "L": 6.767766952966369,
+          "n": 16,
+          "E_even": 0.3178513326884496,
+          "E_odd": 0.5661147456821434,
+          "gap": 0.2482634129936938,
+          "direct_gap": 0.2482634129936926,
+          "gap_relative_error": 7.328383566651553e-08,
+          "direct_gap_relative_error": 7.328383078153422e-08
+        },
+        {
+          "L": 7.767766952966369,
+          "n": 21,
+          "E_even": 0.31785133268846966,
+          "E_odd": 0.5661147456822263,
+          "gap": 0.24826341299375662,
+          "direct_gap": 0.24826341299375948,
+          "gap_relative_error": 7.328408857532054e-08,
+          "direct_gap_relative_error": 7.328410012164e-08
+        },
+        {
+          "L": 8.767766952966369,
+          "n": 28,
+          "E_even": 0.31785133268847704,
+          "E_odd": 0.5661147456822477,
+          "gap": 0.24826341299377064,
+          "direct_gap": 0.2482634129937512,
+          "gap_relative_error": 7.32841451966948e-08,
+          "direct_gap_relative_error": 7.328406681494926e-08
+        }
+      ],
+      "full_grid_history": [
+        {
+          "L": 8.0,
+          "n": 121,
+          "levels": [
+            0.3178513326884295,
+            0.5661147456821864
+          ]
+        },
+        {
+          "L": 10.0,
+          "n": 201,
+          "levels": [
+            0.3178513326884984,
+            0.5661147456822437
+          ]
+        },
+        {
+          "L": 12.0,
+          "n": 301,
+          "levels": [
+            0.317851332688458,
+            0.5661147456821285
+          ]
+        }
+      ]
+    }
+  ]
+}

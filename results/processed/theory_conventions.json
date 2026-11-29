@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "git_commit": "ca4203f81fe274dff8b56099c512c19598a99c8f",
+    "includes_uncommitted_changes": true,
+    "timestamp_utc": "2026-11-26T23:51:00.586652+00:00",
+    "python": "3.13.14",
+    "numpy": "2.5.5",
+    "mpmath": "1.4.1",
+    "params": {
+      "g": "0.007",
+      "dps": 60
+    },
+    "method": "Exact rational series algebra and high-precision quadrature"
+  },
+  "claims": {
+    "C001": {
+      "action_over_hbar": "23.8095238095238095",
+      "barrier_over_hbar_omega": "4.46428571428571429"
+    },
+    "C002": {
+      "garg_over_hbar_omega": "6.15972370229108446e-10",
+      "two_xi": "6.15972370229108446e-10"
+    },
+    "C003": {
+      "coefficient_g": "-71/12",
+      "coefficient_inverse_action": "-71/72",
+      "ws94_diagram_sum": "-71/72"
+    },
+    "C004": {
+      "coefficient_g_squared": "-6299/288",
+      "coefficient_inverse_action_squared": "-6299/10368",
+      "est15_absolute_difference": "6.17283950617283951e-8"
+    },
+    "C005": {
+      "prefactor_ratio": "0.930191367102632859",
+      "limiting_relative_error": "-0.0698086328973671413"
+    },
+    "C006": {
+      "garg_A": "0.693147180559945309",
+      "absolute_error": "0.0"
+    }
+  }
+}

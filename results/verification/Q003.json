@@ -1,0 +1,108 @@
+{
+  "metadata": {
+    "git_commit": null,
+    "git_commit_note": "Blind calculation generated before runner commit.",
+    "timestamp_utc": "2026-11-27T00:12:09.627704+00:00",
+    "python": "3.13.14",
+    "numpy": "2.5.5",
+    "mpmath": "1.4.1",
+    "params": {
+      "g": "0.08",
+      "working_decimal_digits": 75,
+      "basis_frequencies": [
+        "1.5",
+        "2"
+      ],
+      "basis_sizes_per_parity": [
+        64,
+        96,
+        128,
+        192
+      ]
+    },
+    "method": "Parity-resolved harmonic-oscillator Rayleigh\u2013Ritz. SciPy banded eigensolver seed, mpmath shifted inverse iteration, and residual on the full two-band support of H\u03c8."
+  },
+  "convergence": [
+    {
+      "basis_frequency": "1.5",
+      "basis_size_per_parity": 64,
+      "even_energy": "0.3178513326884718687472644474973472152756206253410748255",
+      "odd_energy": "0.566114745682232299653454548256165481339626012400896698",
+      "splitting": "0.2482634129937604309061901007588182660640053870598218725",
+      "even_full_residual_norm": "3.72131288289e-27",
+      "odd_full_residual_norm": "1.98208751673e-27"
+    },
+    {
+      "basis_frequency": "1.5",
+      "basis_size_per_parity": 96,
+      "even_energy": "0.3178513326884718687472644474973472152756206253410748255",
+      "odd_energy": "0.566114745682232299653454548256165481339626012400896698",
+      "splitting": "0.2482634129937604309061901007588182660640053870598218725",
+      "even_full_residual_norm": "2.8304116675e-38",
+      "odd_full_residual_norm": "2.46934715366e-38"
+    },
+    {
+      "basis_frequency": "1.5",
+      "basis_size_per_parity": 128,
+      "even_energy": "0.3178513326884718687472644474973472152756206253410748255",
+      "odd_energy": "0.566114745682232299653454548256165481339626012400896698",
+      "splitting": "0.2482634129937604309061901007588182660640053870598218725",
+      "even_full_residual_norm": "6.42098950802e-49",
+      "odd_full_residual_norm": "1.89983361179e-48"
+    },
+    {
+      "basis_frequency": "1.5",
+      "basis_size_per_parity": 192,
+      "even_energy": "0.3178513326884718687472644474973472152756206253410748255",
+      "odd_energy": "0.566114745682232299653454548256165481339626012400896698",
+      "splitting": "0.2482634129937604309061901007588182660640053870598218725",
+      "even_full_residual_norm": "2.36410372932e-65",
+      "odd_full_residual_norm": "1.07055662194e-65"
+    },
+    {
+      "basis_frequency": "2",
+      "basis_size_per_parity": 64,
+      "even_energy": "0.3178513326884718687472644474973472152756206253410748255",
+      "odd_energy": "0.566114745682232299653454548256165481339626012400896698",
+      "splitting": "0.2482634129937604309061901007588182660640053870598218725",
+      "even_full_residual_norm": "1.36865788279e-31",
+      "odd_full_residual_norm": "1.80074527838e-31"
+    },
+    {
+      "basis_frequency": "2",
+      "basis_size_per_parity": 96,
+      "even_energy": "0.3178513326884718687472644474973472152756206253410748255",
+      "odd_energy": "0.566114745682232299653454548256165481339626012400896698",
+      "splitting": "0.2482634129937604309061901007588182660640053870598218725",
+      "even_full_residual_norm": "4.22187644811e-45",
+      "odd_full_residual_norm": "6.26368678201e-45"
+    },
+    {
+      "basis_frequency": "2",
+      "basis_size_per_parity": 128,
+      "even_energy": "0.3178513326884718687472644474973472152756206253410748255",
+      "odd_energy": "0.566114745682232299653454548256165481339626012400896698",
+      "splitting": "0.2482634129937604309061901007588182660640053870598218725",
+      "even_full_residual_norm": "5.6299055356e-58",
+      "odd_full_residual_norm": "6.36389096519e-58"
+    },
+    {
+      "basis_frequency": "2",
+      "basis_size_per_parity": 192,
+      "even_energy": "0.3178513326884718687472644474973472152756206253410748255",
+      "odd_energy": "0.566114745682232299653454548256165481339626012400896698",
+      "splitting": "0.2482634129937604309061901007588182660640053870598218725",
+      "even_full_residual_norm": "1.09346348416e-63",
+      "odd_full_residual_norm": "8.31425293223e-65"
+    }
+  ],
+  "reported": {
+    "basis_frequency": "2",
+    "basis_size_per_parity": 192,
+    "even_energy": "0.3178513326884718687472644474973472152756206253410748255",
+    "odd_energy": "0.566114745682232299653454548256165481339626012400896698",
+    "splitting": "0.2482634129937604309061901007588182660640053870598218725",
+    "even_full_residual_norm": "1.09346348416e-63",
+    "odd_full_residual_norm": "8.31425293223e-65"
+  }
+}
