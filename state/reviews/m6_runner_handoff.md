@@ -1,5 +1,21 @@
 # M6 runner handoff
 
+## Authorized execution
+
+The owner authorized a commit-only runner. It staged the three already-reviewed D003 paths as baseline commit `dbdf399f2385dd29f28194a0f4d4de2e2bf67d82`, then staged exactly the 99 allowlisted paths as research commit `aac740e20b8267b80d07d115307aafe1dcacd85c`. Neither commit contains the original report. The research commit contains no protected paths. The staged path sets were checked before each commit and the committed path sets afterwards. A Git archive of the research revision passes the protection check.
+
+## Verified producing replay
+
+M6 passes. Replayed the DVR scan, isolated blind HO solve, and comparison from source at the research commit. The calculation records and the threshold classifications match the archived data exactly after excluding fresh run metadata and input digests derived from it. Replayed the low-barrier, high-precision, and independent benchmark commands. Their numerical records match. D003 changes the comparison reference for the low-barrier case and preserves the computed energies. Rebuilt the manuscript from a Git archive and confirmed that its rendered pages match the audited PDF.
+
+The manuscript claim rows name the research commit as the verified producing **replay** revision. The historical artifacts retain their original run metadata. Git's LF normalization changed the committed byte representation of some text files. The archived input digests can be reproduced from the committed blobs with their original CRLF line endings. The fresh comparison records digests of its actual replay inputs.
+
+Windows fast suite: `16 passed, 1 deselected in 20.60s`. Protection: `PROTECTED OK` in both the working tree and the Git archive. M0 remains open. There is no configured GitHub remote and no hosted run was started. `state/DONE` remains absent.
+
+## Pre-authorization record
+
+The notes below record the pre-authorization state and the constraints the scoped runner observed.
+
 The index is empty and HEAD is the scaffold. The working tree contains the research, an explicitly excluded original report, and a pre-existing protected-file delta from D003. Both checked-in runners fall back to planning when the backlog is complete and stage the entire working tree. The PowerShell dry-run flag skips the agent invocation but still reaches Git mutations. Neither runner supports a commit from an explicit allowlist. No runner or Git mutation was started.
 
 [m6_commit_allowlist.txt](m6_commit_allowlist.txt) contains the exact repository-relative paths for the non-protected research snapshot, including the source, configuration, output artifacts, manuscript, tests, and audit records. A maintainer-authorized commit-only runner needs to stage precisely those files and verify the resulting index. The original report, ignored outputs and caches, and protected paths are outside this list.

@@ -1,8 +1,10 @@
 # Sign-off recheck
 
-**Disposition.** M1 through M5 pass. D014 records the M1 and M4 audit. The final runner recheck found that M0 still lacks hosted Windows and Ubuntu CI evidence and M6 still lacks producing commits. Project sign-off is withheld and `state/DONE` remains absent.
+**Disposition.** M1 through M6 pass. The owner-authorized runner committed the D003 baseline separately from the allowlisted research snapshot. The manuscript's numerical claims are linked to the verified committed replay. M0 still lacks hosted Windows and Ubuntu CI evidence. Project sign-off is withheld and `state/DONE` remains absent.
 
 ## Final runner and hosted CI recheck
+
+Following owner authorization, the scoped runner created the D003 and research commits. The [handoff](m6_runner_handoff.md) records their revisions and the replay evidence. The following paragraphs describe the prior, pre-authorization recheck.
 
 The [scoped runner handoff](m6_runner_handoff.md) now includes an exact commit allowlist and explains how to carry the pre-existing D003 baseline separately. The index remains empty. The manuscript claim and artifact audit passed again, and commit lineage remains pending.
 
@@ -24,7 +26,7 @@ The project owner authorized the corrected tilted-doublet model with higher stat
 | M3 | Pass under D013. The plot and sampled brackets are supported in both units. Landau–Lifshitz WKB has no global persistent threshold. The other approximations eventually stay below the cutoff, with their global cutoff locations unresolved. |
 | M4 | Pass under D014. The blind HO comparison covers every coordinate, meets both numerical tolerances and preserves the threshold classifications. The relevant claims are accepted following independent verification. |
 | M5 | Pass. C022 supports symmetric timing and C025 supports both corrected tilt observables. |
-| M6 | The existing manuscript build and accepted-claim audit remain valid. Final project sign-off and producing-commit provenance are pending. |
+| M6 | Pass. The manuscript rebuild and accepted-claim audit pass, and the ledger links each cited claim to the verified producing replay revision. |
 
 The recheck found no basis to write `state/DONE`. The fast suite passed and the protected-file manifest matched.
 
