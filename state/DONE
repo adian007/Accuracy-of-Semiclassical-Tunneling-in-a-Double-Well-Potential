@@ -1,0 +1,8 @@
+Final referee sign-off — 2026-11-30
+
+All milestones M0–M6 pass.
+Audited research revision: 8fc64127c21f47030db893ecb58bde72622e2992
+Hosted CI: https://github.com/adian007/Accuracy-of-Semiclassical-Tunneling-in-a-Double-Well-Potential/actions/runs/46432333165
+windows-latest: success
+ubuntu-latest: success
+Evidence: state/reviews/signoff_recheck.md

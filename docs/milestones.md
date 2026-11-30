@@ -1,5 +1,5 @@
 # Definition of Done (runner stops only when all boxes are ticked AND the Referee writes state/DONE)
-- [ ] M0 env: `uv sync` OK; HO oracle E_n=n+½ to 1e−12; CI green on windows-latest + ubuntu-latest.
+- [x] M0 env: `uv sync` OK; HO oracle E_n=n+½ to 1e−12; CI green on windows-latest + ubuntu-latest.
 - [x] M1 converged ΔE(S0) for S0∈[2,40] (≥40 points), parity split, rel. error bars from refinement; float64 ≤25, mp beyond.
 - [x] M2 semiclassical.py implements §3 formulas; unit tests vs Garg A=ln2 and ZJJ g=0.005/0.007 oracles.
 - [x] M3 error plots for LL, Garg and the instanton loop truncations. Report first-entry and persistent-suffix brackets on the sampled range, with uncertainty in S0 and V0/ħω. Separately report verified asymptotic conclusions about global persistence and identify any unresolved global cutoff locations (C008, C015–C021, C028, C029, D013).

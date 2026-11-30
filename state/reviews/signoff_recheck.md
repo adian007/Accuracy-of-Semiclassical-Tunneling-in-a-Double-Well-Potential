@@ -1,6 +1,8 @@
 # Sign-off recheck
 
-**Disposition.** M1 through M6 pass. The owner-authorized runner committed the D003 baseline separately from the allowlisted research snapshot. The manuscript's numerical claims are linked to the verified committed replay. M0 still lacks hosted Windows and Ubuntu CI evidence. Project sign-off is withheld and `state/DONE` remains absent.
+**Disposition, 2026-11-30.** M0 through M6 pass. The hosted Windows and Ubuntu jobs passed for the exact pushed revision, which contains the audited research and manuscript provenance commits. Final project sign-off is granted.
+
+The [GitHub Actions push run](https://github.com/adian007/Accuracy-of-Semiclassical-Tunneling-in-a-Double-Well-Potential/actions/runs/46432333165) tested `8fc64127c21f47030db893ecb58bde72622e2992`. The [Windows job](https://github.com/adian007/Accuracy-of-Semiclassical-Tunneling-in-a-Double-Well-Potential/actions/runs/46432333165/job/141895079920) and the [Ubuntu job](https://github.com/adian007/Accuracy-of-Semiclassical-Tunneling-in-a-Double-Well-Potential/actions/runs/46432333165/job/141895080344) each completed successfully, including locked dependency sync, protection verification, and fast pytest. The accepted harmonic benchmark C011 supplies the remaining M0 evidence. Local locked sync, the fast suite, and the protection check also passed. The sections below retain the earlier review history.
 
 ## Final runner and hosted CI recheck
 
